@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "wasteland",
+  "version": "1.0.0",
+  "name": "Wasteland Survival",
+  "description": "A focused zombie-apocalypse survival foundation.",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.enderdevelopment.wasteland.WastelandMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
